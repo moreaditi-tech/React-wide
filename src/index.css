@@ -1,0 +1,21 @@
+/* CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Full height layout */
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+/* Body defaults */
+body {
+  background-color: #151313;
+  color: #f3ecec;
+}
+
